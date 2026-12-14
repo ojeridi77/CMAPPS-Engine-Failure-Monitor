@@ -7,3 +7,5 @@ simulate:  ; python -m simulator.run
 bridge:    ; python -m bridge.run
 test:      ; pytest -q
 lint:      ; ruff check .
+bronze: ; python -m streaming.bronze
+silver: ; python -m streaming.silver
